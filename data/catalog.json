@@ -5,13 +5,13 @@
       "slug": "algorithms-for-memory-hierarchies",
       "title": "Algorithms for Memory Hierarchies",
       "subtitle": "Meyer, Sanders & Sibeyn (eds., 2003)",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/algorithms-for-memory-hierarchies.jpg"
     },
     {
       "slug": "algorithms-for-modern-hardware",
       "title": "Algorithms for Modern Hardware",
       "subtitle": "Sergey Slotin",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/algorithms-for-modern-hardware.svg"
     },
     {
       "slug": "compilers_principles_techniques_and_tools",
@@ -35,7 +35,7 @@
       "slug": "computer_systems_a_programmer_perspective",
       "title": "Computer Systems: A Programmer's Perspective",
       "subtitle": "CSAPP companion",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/computer_systems_a_programmer_perspective.jpg"
     },
     {
       "slug": "digital_design",
@@ -47,7 +47,7 @@
       "slug": "hackers-delight",
       "title": "Hacker's Delight",
       "subtitle": "Henry S. Warren Jr.",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/hackers-delight.jpg"
     },
     {
       "slug": "introduction_to_algorithms",
@@ -65,7 +65,7 @@
       "slug": "programming-massively-parallel-processors",
       "title": "Programming Massively Parallel Processors",
       "subtitle": "Hwu, Kirk & El Hajj",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/programming-massively-parallel-processors.jpg"
     },
     {
       "slug": "rust_programming_language",
@@ -77,7 +77,7 @@
       "slug": "sequential-and-parallel-algorithms-and-data-structures",
       "title": "Sequential and Parallel Algorithms and Data Structures",
       "subtitle": "Sanders et al. (2019)",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/sequential-and-parallel-algorithms-and-data-structures.jpg"
     },
     {
       "slug": "structure_and_interpretation_of_computer_programs",
@@ -89,13 +89,13 @@
       "slug": "the-art-of-computer-programming",
       "title": "The Art of Computer Programming",
       "subtitle": "Donald E. Knuth",
-      "cover": "covers/placeholder.svg"
+      "cover": "covers/the-art-of-computer-programming.jpg"
     },
     {
       "slug": "types_and_programming_languages",
       "title": "Types and Programming Languages",
       "subtitle": "Benjamin C. Pierce",
-      "cover": "covers/types_and_programming_languages.png"
+      "cover": "covers/types_and_programming_languages.jpg"
     }
   ]
 }
