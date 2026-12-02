@@ -1,0 +1,101 @@
+{
+  "base": "https://reverse-distill-computer-textbooks.github.io",
+  "companions": [
+    {
+      "slug": "algorithms-for-memory-hierarchies",
+      "title": "Algorithms for Memory Hierarchies",
+      "subtitle": "Meyer, Sanders & Sibeyn (eds., 2003)",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "algorithms-for-modern-hardware",
+      "title": "Algorithms for Modern Hardware",
+      "subtitle": "Sergey Slotin",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "compilers_principles_techniques_and_tools",
+      "title": "Compilers: Principles, Techniques, and Tools",
+      "subtitle": "Dragon Book companion",
+      "cover": "covers/compilers_principles_techniques_and_tools.jpg"
+    },
+    {
+      "slug": "computer_architecture_a_quantitative_approach",
+      "title": "Computer Architecture: A Quantitative Approach",
+      "subtitle": "Hennessy & Patterson",
+      "cover": "covers/computer_architecture_a_quantitative_approach.jpg"
+    },
+    {
+      "slug": "computer_structures_principles_and_examples",
+      "title": "Computer Structures: Principles and Examples",
+      "subtitle": "Siewiorek, Bell & Newell",
+      "cover": "covers/computer_structures_principles_and_examples.png"
+    },
+    {
+      "slug": "computer_systems_a_programmer_perspective",
+      "title": "Computer Systems: A Programmer's Perspective",
+      "subtitle": "CSAPP companion",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "digital_design",
+      "title": "Digital Design",
+      "subtitle": "Mano / Mano & Ciletti",
+      "cover": "covers/digital_design.png"
+    },
+    {
+      "slug": "hackers-delight",
+      "title": "Hacker's Delight",
+      "subtitle": "Henry S. Warren Jr.",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "introduction_to_algorithms",
+      "title": "Introduction to Algorithms",
+      "subtitle": "Cormen, Leiserson, Rivest & Stein",
+      "cover": "covers/introduction_to_algorithms.jpg"
+    },
+    {
+      "slug": "introduction_to_the_theory_of_computation",
+      "title": "Introduction to the Theory of Computation",
+      "subtitle": "Michael Sipser",
+      "cover": "covers/introduction_to_the_theory_of_computation.png"
+    },
+    {
+      "slug": "programming-massively-parallel-processors",
+      "title": "Programming Massively Parallel Processors",
+      "subtitle": "Hwu, Kirk & El Hajj",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "rust_programming_language",
+      "title": "The Rust Programming Language",
+      "subtitle": "Rust Book companion",
+      "cover": "covers/rust_programming_language.png"
+    },
+    {
+      "slug": "sequential-and-parallel-algorithms-and-data-structures",
+      "title": "Sequential and Parallel Algorithms and Data Structures",
+      "subtitle": "Sanders et al. (2019)",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "structure_and_interpretation_of_computer_programs",
+      "title": "Structure and Interpretation of Computer Programs",
+      "subtitle": "Abelson & Sussman",
+      "cover": "covers/structure_and_interpretation_of_computer_programs.jpg"
+    },
+    {
+      "slug": "the-art-of-computer-programming",
+      "title": "The Art of Computer Programming",
+      "subtitle": "Donald E. Knuth",
+      "cover": "covers/placeholder.svg"
+    },
+    {
+      "slug": "types_and_programming_languages",
+      "title": "Types and Programming Languages",
+      "subtitle": "Benjamin C. Pierce",
+      "cover": "covers/types_and_programming_languages.png"
+    }
+  ]
+}
