@@ -62,6 +62,12 @@
       "cover": "covers/introduction_to_the_theory_of_computation.png"
     },
     {
+      "slug": "paip-lisp",
+      "title": "Paradigms of Artificial Intelligence Programming",
+      "subtitle": "Peter Norvig (1992) · original textbook and Common Lisp code",
+      "cover": "paip-lisp/_media/paip-cover.gif"
+    },
+    {
       "slug": "programming-massively-parallel-processors",
       "title": "Programming Massively Parallel Processors",
       "subtitle": "Hwu, Kirk & El Hajj",
