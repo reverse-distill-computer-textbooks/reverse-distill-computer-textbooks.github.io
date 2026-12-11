@@ -12,7 +12,6 @@
   <text x="200" y="170" text-anchor="middle" fill="#f7fafc" font-family="system-ui,Segoe UI,sans-serif" font-size="30" font-weight="700">The Hitchhiker&#x27;s</text>
   <text x="200" y="212" text-anchor="middle" fill="#bee3f8" font-family="system-ui,Segoe UI,sans-serif" font-size="30" font-weight="700">Guide to Logical</text>
   <text x="200" y="254" text-anchor="middle" fill="#f7fafc" font-family="system-ui,Segoe UI,sans-serif" font-size="30" font-weight="700">Verification</text>
-  <text x="200" y="336" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="18">Baanen, Bentkamp, Blanchette et</text>
-  <text x="200" y="362" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="18">al.</text>
+  <text x="200" y="336" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="18">Baanen, Bentkamp, Blanchette et al.</text>
   <text x="200" y="478" text-anchor="middle" fill="#a0aec0" font-family="system-ui,sans-serif" font-size="14">open web edition</text>
 </svg>
