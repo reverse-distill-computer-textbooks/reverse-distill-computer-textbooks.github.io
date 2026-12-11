@@ -5,103 +5,121 @@
       "slug": "algorithms-for-memory-hierarchies",
       "title": "Algorithms for Memory Hierarchies",
       "subtitle": "Meyer, Sanders & Sibeyn (eds., 2003)",
-      "cover": "covers/algorithms-for-memory-hierarchies.jpg"
+      "cover": "covers/algorithms-for-memory-hierarchies.jpg",
+      "review": "slop"
     },
     {
       "slug": "algorithms-for-modern-hardware",
       "title": "Algorithms for Modern Hardware",
       "subtitle": "Sergey Slotin",
-      "cover": "covers/algorithms-for-modern-hardware.svg"
+      "cover": "covers/algorithms-for-modern-hardware.svg",
+      "review": "slop"
     },
     {
       "slug": "compilers_principles_techniques_and_tools",
       "title": "Compilers: Principles, Techniques, and Tools",
       "subtitle": "Dragon Book companion",
-      "cover": "covers/compilers_principles_techniques_and_tools.jpg"
+      "cover": "covers/compilers_principles_techniques_and_tools.jpg",
+      "review": "human-review-in-progress"
     },
     {
       "slug": "computer_architecture_a_quantitative_approach",
       "title": "Computer Architecture: A Quantitative Approach",
       "subtitle": "Hennessy & Patterson",
-      "cover": "covers/computer_architecture_a_quantitative_approach.jpg"
+      "cover": "covers/computer_architecture_a_quantitative_approach.jpg",
+      "review": "human-review-in-progress"
     },
     {
       "slug": "computer_structures_principles_and_examples",
       "title": "Computer Structures: Principles and Examples",
       "subtitle": "Siewiorek, Bell & Newell",
-      "cover": "covers/computer_structures_principles_and_examples.png"
+      "cover": "covers/computer_structures_principles_and_examples.png",
+      "review": "slop"
     },
     {
       "slug": "computer_systems_a_programmer_perspective",
       "title": "Computer Systems: A Programmer's Perspective",
       "subtitle": "CSAPP companion",
-      "cover": "covers/computer_systems_a_programmer_perspective.jpg"
+      "cover": "covers/computer_systems_a_programmer_perspective.jpg",
+      "review": "slop"
     },
     {
       "slug": "digital_design",
       "title": "Digital Design",
       "subtitle": "Mano / Mano & Ciletti",
-      "cover": "covers/digital_design.png"
+      "cover": "covers/digital_design.png",
+      "review": "human-reviewed",
+      "libgen": true
     },
     {
       "slug": "hackers-delight",
       "title": "Hacker's Delight",
       "subtitle": "Henry S. Warren Jr.",
-      "cover": "covers/hackers-delight.jpg"
+      "cover": "covers/hackers-delight.jpg",
+      "review": "slop"
     },
     {
       "slug": "introduction_to_algorithms",
       "title": "Introduction to Algorithms",
       "subtitle": "Cormen, Leiserson, Rivest & Stein",
-      "cover": "covers/introduction_to_algorithms.jpg"
+      "cover": "covers/introduction_to_algorithms.jpg",
+      "review": "slop"
     },
     {
       "slug": "introduction_to_the_theory_of_computation",
       "title": "Introduction to the Theory of Computation",
       "subtitle": "Michael Sipser",
-      "cover": "covers/introduction_to_the_theory_of_computation.png"
+      "cover": "covers/introduction_to_the_theory_of_computation.png",
+      "review": "slop"
     },
     {
       "slug": "paip-lisp",
       "title": "Paradigms of Artificial Intelligence Programming",
       "subtitle": "Peter Norvig (1992) · original textbook and Common Lisp code",
-      "cover": "paip-lisp/_media/paip-cover.gif"
+      "cover": "paip-lisp/_media/paip-cover.gif",
+      "review": "slop"
     },
     {
       "slug": "programming-massively-parallel-processors",
       "title": "Programming Massively Parallel Processors",
       "subtitle": "Hwu, Kirk & El Hajj",
-      "cover": "covers/programming-massively-parallel-processors.jpg"
+      "cover": "covers/programming-massively-parallel-processors.jpg",
+      "review": "slop"
     },
     {
       "slug": "rust_programming_language",
       "title": "The Rust Programming Language",
       "subtitle": "Rust Book companion",
-      "cover": "covers/rust_programming_language.png"
+      "cover": "covers/rust_programming_language.png",
+      "review": "human-review-in-progress"
     },
     {
       "slug": "sequential-and-parallel-algorithms-and-data-structures",
       "title": "Sequential and Parallel Algorithms and Data Structures",
       "subtitle": "Sanders et al. (2019)",
-      "cover": "covers/sequential-and-parallel-algorithms-and-data-structures.jpg"
+      "cover": "covers/sequential-and-parallel-algorithms-and-data-structures.jpg",
+      "review": "slop"
     },
     {
       "slug": "structure_and_interpretation_of_computer_programs",
       "title": "Structure and Interpretation of Computer Programs",
       "subtitle": "Abelson & Sussman",
-      "cover": "covers/structure_and_interpretation_of_computer_programs.jpg"
+      "cover": "covers/structure_and_interpretation_of_computer_programs.jpg",
+      "review": "slop"
     },
     {
       "slug": "the-art-of-computer-programming",
       "title": "The Art of Computer Programming",
       "subtitle": "Donald E. Knuth",
-      "cover": "covers/the-art-of-computer-programming.jpg"
+      "cover": "covers/the-art-of-computer-programming.jpg",
+      "review": "slop"
     },
     {
       "slug": "types_and_programming_languages",
       "title": "Types and Programming Languages",
       "subtitle": "Benjamin C. Pierce",
-      "cover": "covers/types_and_programming_languages.jpg"
+      "cover": "covers/types_and_programming_languages.jpg",
+      "review": "slop"
     }
   ]
 }

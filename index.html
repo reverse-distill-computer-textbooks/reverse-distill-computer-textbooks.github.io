@@ -47,6 +47,20 @@
     .card p { margin: 0; font-size: 0.8rem; opacity: 0.85; }
     .card .site { margin-top: 0.65rem; font-size: 0.78rem; color: LinkText; text-decoration: underline; }
     footer { margin-top: 2.5rem; font-size: 0.88rem; opacity: 0.85; max-width: 44rem; }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.55rem 0 0; padding: 0; list-style: none; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      padding: 0.12rem 0.45rem 0.12rem 0.2rem;
+      border: 1px solid var(--border); border-radius: 999px;
+      background: Canvas; font-size: 0.7rem; font-weight: 600; line-height: 1.2;
+    }
+    .badge img, .legend img { width: 1.15rem; height: 1.15rem; aspect-ratio: auto; object-fit: contain; background: none; flex: none; }
+    .legend { margin: 0 0 1.75rem; max-width: 44rem; font-size: 0.85rem; }
+    .legend summary { cursor: pointer; font-weight: 600; }
+    .legend dl { display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 0.6rem; margin: 0.75rem 0 0; }
+    .legend dt { display: flex; align-items: center; gap: 0.4rem; font-weight: 600; white-space: nowrap; }
+    .legend dd { margin: 0; opacity: 0.85; }
+    .legend h3 { grid-column: 1 / -1; font-size: 0.8rem; margin: 0.4rem 0 0; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; }
     .status { margin-top: 1rem; font-size: 0.9rem; }
     .status.error { color: #b00020; }
   </style>
@@ -59,6 +73,10 @@
       These projects are <strong>not</strong> replacements for the books. Study with your own licensed editions.
     </p>
     <p class="org-link"><a href="https://github.com/orgs/reverse-distill-computer-textbooks">Organization on GitHub</a></p>
+    <details class="legend" id="legend">
+      <summary>What the badges mean</summary>
+      <dl id="legend-list"></dl>
+    </details>
     <ul class="grid" id="catalog" hidden></ul>
     <p class="status" id="status" aria-live="polite">Loading companions…</p>
     <footer>
@@ -67,6 +85,78 @@
   </div>
   <script>
     (function () {
+      // One table drives both the legend and the per-card badges.
+      // catalog.json: "review" is one of the REVIEW keys; "libgen": true marks the PDF badge.
+      var REVIEW = {
+        'human-reviewed': {
+          label: 'Human reviewed',
+          icon: 'badges/human-reviewed.svg',
+          help: 'A person has read the companion end to end and checked it against the book.'
+        },
+        'human-review-in-progress': {
+          label: 'Human review in progress',
+          icon: 'badges/human-review-in-progress.svg',
+          help: 'A person is working through it now. Parts may still change.'
+        },
+        'ai-review': {
+          label: 'AI review',
+          icon: 'badges/ai-review.svg',
+          help: 'Checked by AI only. No person has reviewed it yet.'
+        },
+        'slop': {
+          label: 'Slop',
+          icon: 'badges/slop.svg',
+          help: 'Not reviewed yet, by a person or by AI. Expect errors.'
+        }
+      };
+      var LIBGEN = {
+        label: 'Bring your own PDF',
+        icon: 'badges/libgen.svg',
+        help: 'The reader can open your own copy of the textbook beside the notes, at the matching page. ' +
+          'The site never ships the PDF: you supply it locally, as the companion\'s README explains.'
+      };
+
+      function badge(def) {
+        var li = document.createElement('li');
+        li.className = 'badge';
+        li.title = def.label + ': ' + def.help;
+        var icon = document.createElement('img');
+        icon.src = def.icon;
+        icon.alt = '';
+        icon.width = 18;
+        icon.height = 18;
+        var text = document.createElement('span');
+        text.textContent = def.label;
+        li.appendChild(icon);
+        li.appendChild(text);
+        return li;
+      }
+
+      function legendRow(list, def) {
+        var dt = document.createElement('dt');
+        var icon = document.createElement('img');
+        icon.src = def.icon;
+        icon.alt = '';
+        dt.appendChild(icon);
+        dt.appendChild(document.createTextNode(def.label));
+        var dd = document.createElement('dd');
+        dd.textContent = def.help;
+        list.appendChild(dt);
+        list.appendChild(dd);
+      }
+
+      (function buildLegend() {
+        var list = document.getElementById('legend-list');
+        var h = document.createElement('h3');
+        h.textContent = 'Review status';
+        list.appendChild(h);
+        Object.keys(REVIEW).forEach(function (k) { legendRow(list, REVIEW[k]); });
+        h = document.createElement('h3');
+        h.textContent = 'Reader features';
+        list.appendChild(h);
+        legendRow(list, LIBGEN);
+      })();
+
       var catalog = document.getElementById('catalog');
       var status = document.getElementById('status');
       fetch('data/catalog.json', { credentials: 'same-origin' })
@@ -97,6 +187,12 @@
             site.textContent = 'Open reader';
             body.appendChild(h2);
             body.appendChild(sub);
+            var badges = document.createElement('ul');
+            badges.className = 'badges';
+            badges.setAttribute('aria-label', 'Status');
+            if (REVIEW[item.review]) badges.appendChild(badge(REVIEW[item.review]));
+            if (item.libgen) badges.appendChild(badge(LIBGEN));
+            if (badges.childNodes.length) body.appendChild(badges);
             body.appendChild(site);
             a.appendChild(img);
             a.appendChild(body);
