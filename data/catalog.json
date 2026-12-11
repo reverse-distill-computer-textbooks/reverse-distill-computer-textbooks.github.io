@@ -2,6 +2,30 @@
   "base": "https://reverse-distill-computer-textbooks.github.io",
   "companions": [
     {
+      "slug": "a_discipline_of_programming",
+      "title": "A Discipline of Programming",
+      "subtitle": "Edsger W. Dijkstra (1976)",
+      "cover": "covers/a_discipline_of_programming.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "advanced_programming_in_the_unix_environment",
+      "title": "Advanced Programming in the UNIX Environment",
+      "subtitle": "W. Richard Stevens · first edition (1992)",
+      "cover": "covers/advanced_programming_in_the_unix_environment.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "advanced_topics_in_types_and_programming_languages",
+      "title": "Advanced Topics in Types and Programming Languages",
+      "subtitle": "Benjamin C. Pierce (ed.)",
+      "cover": "covers/advanced_topics_in_types_and_programming_languages.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "algorithms-for-memory-hierarchies",
       "title": "Algorithms for Memory Hierarchies",
       "subtitle": "Meyer, Sanders & Sibeyn (eds., 2003)",
@@ -14,6 +38,30 @@
       "subtitle": "Sergey Slotin",
       "cover": "covers/algorithms-for-modern-hardware.svg",
       "review": "slop"
+    },
+    {
+      "slug": "artificial_intelligence_a_modern_approach",
+      "title": "Artificial Intelligence: A Modern Approach",
+      "subtitle": "Russell & Norvig · fourth US edition",
+      "cover": "covers/artificial_intelligence_a_modern_approach.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "cmos_vlsi_design",
+      "title": "CMOS VLSI Design",
+      "subtitle": "Weste & Harris · fourth edition",
+      "cover": "covers/cmos_vlsi_design.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "code_complete",
+      "title": "Code Complete",
+      "subtitle": "Steve McConnell · second edition",
+      "cover": "covers/code_complete.jpg",
+      "review": "slop",
+      "pages": false
     },
     {
       "slug": "compilers_principles_techniques_and_tools",
@@ -30,6 +78,38 @@
       "review": "human-review-in-progress"
     },
     {
+      "slug": "computer_arithmetic",
+      "title": "Computer Arithmetic",
+      "subtitle": "Behrooz Parhami · second edition",
+      "cover": "covers/computer_arithmetic.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "computer_graphics_principles_and_practice",
+      "title": "Computer Graphics: Principles and Practice",
+      "subtitle": "Hughes, van Dam, McGuire et al. · third edition",
+      "cover": "covers/computer_graphics_principles_and_practice.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "computer_organization_and_design",
+      "title": "Computer Organization and Design",
+      "subtitle": "Patterson & Hennessy · RISC-V edition (2017)",
+      "cover": "covers/computer_organization_and_design.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "computer_security_art_and_science",
+      "title": "Computer Security: Art and Science",
+      "subtitle": "Matt Bishop · second edition",
+      "cover": "covers/computer_security_art_and_science.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "computer_structures_principles_and_examples",
       "title": "Computer Structures: Principles and Examples",
       "subtitle": "Siewiorek, Bell & Newell",
@@ -44,12 +124,124 @@
       "review": "slop"
     },
     {
+      "slug": "computers_and_intractability",
+      "title": "Computers and Intractability",
+      "subtitle": "Garey & Johnson (1979)",
+      "cover": "covers/computers_and_intractability.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "concrete_semantics",
+      "title": "Concrete Semantics",
+      "subtitle": "Nipkow & Klein (2014)",
+      "cover": "covers/concrete_semantics.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "convex_optimization",
+      "title": "Convex Optimization",
+      "subtitle": "Boyd & Vandenberghe",
+      "cover": "covers/convex_optimization.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "cryptography_engineering",
+      "title": "Cryptography Engineering",
+      "subtitle": "Ferguson, Schneier & Kohno",
+      "cover": "covers/cryptography_engineering.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "deep_learning",
+      "title": "Deep Learning",
+      "subtitle": "Goodfellow, Bengio & Courville",
+      "cover": "covers/deep_learning.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "designing_data_intensive_applications",
+      "title": "Designing Data-Intensive Applications",
+      "subtitle": "Martin Kleppmann · second edition (2026)",
+      "cover": "covers/designing_data_intensive_applications.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "digital_design",
       "title": "Digital Design",
       "subtitle": "Mano / Mano & Ciletti",
       "cover": "covers/digital_design.jpg",
       "review": "human-reviewed",
       "libgen": true
+    },
+    {
+      "slug": "digital_design_and_computer_architecture",
+      "title": "Digital Design and Computer Architecture",
+      "subtitle": "Harris & Harris · MIPS edition (2007)",
+      "cover": "covers/digital_design_and_computer_architecture.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "digital_integrated_circuits",
+      "title": "Digital Integrated Circuits",
+      "subtitle": "Jan M. Rabaey · first edition",
+      "cover": "covers/digital_integrated_circuits.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "discrete_mathematics_and_its_applications",
+      "title": "Discrete Mathematics and Its Applications",
+      "subtitle": "Kenneth H. Rosen · eighth edition",
+      "cover": "covers/discrete_mathematics_and_its_applications.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "discrete_time_signal_processing",
+      "title": "Discrete-Time Signal Processing",
+      "subtitle": "Oppenheim & Schafer · third edition",
+      "cover": "covers/discrete_time_signal_processing.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "distributed_algorithms",
+      "title": "Distributed Algorithms",
+      "subtitle": "Nancy A. Lynch",
+      "cover": "covers/distributed_algorithms.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "elements_of_information_theory",
+      "title": "Elements of Information Theory",
+      "subtitle": "Cover & Thomas · first edition",
+      "cover": "covers/elements_of_information_theory.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "essentials_of_programming_languages",
+      "title": "Essentials of Programming Languages",
+      "subtitle": "Friedman & Wand · third edition",
+      "cover": "covers/essentials_of_programming_languages.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "functional_programming_in_lean",
+      "title": "Functional Programming in Lean",
+      "subtitle": "David Thrane Christiansen",
+      "cover": "covers/functional_programming_in_lean.svg",
+      "review": "slop",
+      "pages": false
     },
     {
       "slug": "hackers-delight",
@@ -59,11 +251,99 @@
       "review": "slop"
     },
     {
+      "slug": "handbook_of_practical_logic_and_automated_reasoning",
+      "title": "Handbook of Practical Logic and Automated Reasoning",
+      "subtitle": "John Harrison",
+      "cover": "covers/handbook_of_practical_logic_and_automated_reasoning.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "hitchhikers_guide_to_logical_verification",
+      "title": "The Hitchhiker's Guide to Logical Verification",
+      "subtitle": "Baanen, Bentkamp, Blanchette et al. · 2026 edition",
+      "cover": "covers/hitchhikers_guide_to_logical_verification.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "how_to_prove_it",
+      "title": "How to Prove It",
+      "subtitle": "Daniel J. Velleman · third edition",
+      "cover": "covers/how_to_prove_it.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "information_theory_and_reliable_communication",
+      "title": "Information Theory and Reliable Communication",
+      "subtitle": "Robert G. Gallager (1968)",
+      "cover": "covers/information_theory_and_reliable_communication.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "information_theory_inference_and_learning_algorithms",
+      "title": "Information Theory, Inference, and Learning Algorithms",
+      "subtitle": "David J. C. MacKay (2003)",
+      "cover": "covers/information_theory_inference_and_learning_algorithms.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "interactive_theorem_proving_and_program_development",
+      "title": "Interactive Theorem Proving and Program Development",
+      "subtitle": "Bertot & Castéran (Coq'Art)",
+      "cover": "covers/interactive_theorem_proving_and_program_development.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "introduction_to_algorithms",
       "title": "Introduction to Algorithms",
       "subtitle": "Cormen, Leiserson, Rivest & Stein",
       "cover": "covers/introduction_to_algorithms.jpg",
       "review": "slop"
+    },
+    {
+      "slug": "introduction_to_coding_theory",
+      "title": "Introduction to Coding Theory",
+      "subtitle": "J. H. van Lint · first edition (1982)",
+      "cover": "covers/introduction_to_coding_theory.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "introduction_to_information_retrieval",
+      "title": "Introduction to Information Retrieval",
+      "subtitle": "Manning, Raghavan & Schütze",
+      "cover": "covers/introduction_to_information_retrieval.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "introduction_to_linear_algebra",
+      "title": "Introduction to Linear Algebra",
+      "subtitle": "Gilbert Strang · sixth edition",
+      "cover": "covers/introduction_to_linear_algebra.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "introduction_to_modern_cryptography",
+      "title": "Introduction to Modern Cryptography",
+      "subtitle": "Katz & Lindell · third edition",
+      "cover": "covers/introduction_to_modern_cryptography.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "introduction_to_software_testing",
+      "title": "Introduction to Software Testing",
+      "subtitle": "Ammann & Offutt · second edition",
+      "cover": "covers/introduction_to_software_testing.svg",
+      "review": "slop",
+      "pages": false
     },
     {
       "slug": "introduction_to_the_theory_of_computation",
@@ -73,11 +353,123 @@
       "review": "slop"
     },
     {
+      "slug": "introduction_to_vlsi_systems",
+      "title": "Introduction to VLSI Systems",
+      "subtitle": "Mead & Conway (1980)",
+      "cover": "covers/introduction_to_vlsi_systems.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "learn_tla_plus",
+      "title": "Learn TLA+",
+      "subtitle": "Hillel Wayne",
+      "cover": "covers/learn_tla_plus.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "logic_and_proof",
+      "title": "Logic and Proof",
+      "subtitle": "Avigad, Lewis & van Doorn",
+      "cover": "covers/logic_and_proof.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "logic_in_computer_science",
+      "title": "Logic in Computer Science",
+      "subtitle": "Huth & Ryan · first edition",
+      "cover": "covers/logic_in_computer_science.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "mathematics_in_lean",
+      "title": "Mathematics in Lean",
+      "subtitle": "Avigad & Massot",
+      "cover": "covers/mathematics_in_lean.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "matrix_computations",
+      "title": "Matrix Computations",
+      "subtitle": "Golub & Van Loan · fourth edition",
+      "cover": "covers/matrix_computations.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "metaprogramming_in_lean4",
+      "title": "Metaprogramming in Lean 4",
+      "subtitle": "Paulino, Testa, Ayers et al.",
+      "cover": "covers/metaprogramming_in_lean4.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "model_checking",
+      "title": "Model Checking",
+      "subtitle": "Clarke, Grumberg & Peled",
+      "cover": "covers/model_checking.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "numerical_linear_algebra",
+      "title": "Numerical Linear Algebra",
+      "subtitle": "Trefethen & Bau",
+      "cover": "covers/numerical_linear_algebra.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "operating_systems_three_easy_pieces",
+      "title": "Operating Systems: Three Easy Pieces",
+      "subtitle": "Remzi & Andrea Arpaci-Dusseau",
+      "cover": "covers/operating_systems_three_easy_pieces.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "paip-lisp",
       "title": "Paradigms of Artificial Intelligence Programming",
       "subtitle": "Peter Norvig (1992) · original textbook and Common Lisp code",
       "cover": "paip-lisp/_media/paip-cover.gif",
       "review": "slop"
+    },
+    {
+      "slug": "pattern_recognition_and_machine_learning",
+      "title": "Pattern Recognition and Machine Learning",
+      "subtitle": "Christopher M. Bishop",
+      "cover": "covers/pattern_recognition_and_machine_learning.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "physically_based_rendering",
+      "title": "Physically Based Rendering",
+      "subtitle": "Pharr, Jakob & Humphreys · fourth edition",
+      "cover": "covers/physically_based_rendering.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "practical_tla_plus",
+      "title": "Practical TLA+",
+      "subtitle": "Hillel Wayne",
+      "cover": "covers/practical_tla_plus.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "principles_of_model_checking",
+      "title": "Principles of Model Checking",
+      "subtitle": "Baier & Katoen",
+      "cover": "covers/principles_of_model_checking.jpg",
+      "review": "slop",
+      "pages": false
     },
     {
       "slug": "programming-massively-parallel-processors",
@@ -87,11 +479,35 @@
       "review": "slop"
     },
     {
+      "slug": "programming_pearls",
+      "title": "Programming Pearls",
+      "subtitle": "Jon Bentley · second edition",
+      "cover": "covers/programming_pearls.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "refactoring",
+      "title": "Refactoring",
+      "subtitle": "Martin Fowler · second edition",
+      "cover": "covers/refactoring.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "rust_programming_language",
       "title": "The Rust Programming Language",
       "subtitle": "Rust Book companion",
       "cover": "covers/rust_programming_language.png",
       "review": "human-review-in-progress"
+    },
+    {
+      "slug": "security_engineering",
+      "title": "Security Engineering",
+      "subtitle": "Ross Anderson · third edition",
+      "cover": "covers/security_engineering.jpg",
+      "review": "slop",
+      "pages": false
     },
     {
       "slug": "sequential-and-parallel-algorithms-and-data-structures",
@@ -101,6 +517,38 @@
       "review": "slop"
     },
     {
+      "slug": "software_engineering",
+      "title": "Software Engineering",
+      "subtitle": "Ian Sommerville · tenth edition",
+      "cover": "covers/software_engineering.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "software_foundations",
+      "title": "Software Foundations",
+      "subtitle": "Benjamin C. Pierce et al.",
+      "cover": "covers/software_foundations.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "specifying_systems",
+      "title": "Specifying Systems",
+      "subtitle": "Leslie Lamport",
+      "cover": "covers/specifying_systems.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "speech_and_language_processing",
+      "title": "Speech and Language Processing",
+      "subtitle": "Jurafsky & Martin · third edition draft",
+      "cover": "covers/speech_and_language_processing.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "structure_and_interpretation_of_computer_programs",
       "title": "Structure and Interpretation of Computer Programs",
       "subtitle": "Abelson & Sussman",
@@ -108,11 +556,139 @@
       "review": "slop"
     },
     {
+      "slug": "synthesis_and_optimization_of_digital_circuits",
+      "title": "Synthesis and Optimization of Digital Circuits",
+      "subtitle": "Giovanni De Micheli",
+      "cover": "covers/synthesis_and_optimization_of_digital_circuits.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "tcp_ip_illustrated_volume_1",
+      "title": "TCP/IP Illustrated, Volume 1",
+      "subtitle": "W. Richard Stevens · first edition",
+      "cover": "covers/tcp_ip_illustrated_volume_1.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
       "slug": "the-art-of-computer-programming",
       "title": "The Art of Computer Programming",
       "subtitle": "Donald E. Knuth",
       "cover": "covers/the-art-of-computer-programming.jpg",
       "review": "slop"
+    },
+    {
+      "slug": "the_art_of_electronics",
+      "title": "The Art of Electronics",
+      "subtitle": "Horowitz & Hill · third edition",
+      "cover": "covers/the_art_of_electronics.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_art_of_multiprocessor_programming",
+      "title": "The Art of Multiprocessor Programming",
+      "subtitle": "Herlihy, Shavit, Luchangco & Spear · second edition",
+      "cover": "covers/the_art_of_multiprocessor_programming.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_design_of_everyday_things",
+      "title": "The Design of Everyday Things",
+      "subtitle": "Don Norman · revised edition",
+      "cover": "covers/the_design_of_everyday_things.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_design_of_the_unix_operating_system",
+      "title": "The Design of the UNIX Operating System",
+      "subtitle": "Maurice J. Bach (1986)",
+      "cover": "covers/the_design_of_the_unix_operating_system.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_elements_of_computing_systems",
+      "title": "The Elements of Computing Systems",
+      "subtitle": "Nisan & Schocken · second edition",
+      "cover": "covers/the_elements_of_computing_systems.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_linux_programming_interface",
+      "title": "The Linux Programming Interface",
+      "subtitle": "Michael Kerrisk",
+      "cover": "covers/the_linux_programming_interface.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_little_typer",
+      "title": "The Little Typer",
+      "subtitle": "Friedman & Christiansen",
+      "cover": "covers/the_little_typer.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_mathematical_theory_of_communication",
+      "title": "The Mathematical Theory of Communication",
+      "subtitle": "Shannon & Weaver (1949)",
+      "cover": "covers/the_mathematical_theory_of_communication.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_mythical_man_month",
+      "title": "The Mythical Man-Month",
+      "subtitle": "Frederick P. Brooks Jr. · anniversary edition",
+      "cover": "covers/the_mythical_man_month.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_phoenix_project",
+      "title": "The Phoenix Project",
+      "subtitle": "Kim, Behr & Spafford",
+      "cover": "covers/the_phoenix_project.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_pragmatic_programmer",
+      "title": "The Pragmatic Programmer",
+      "subtitle": "Thomas & Hunt · 20th anniversary edition",
+      "cover": "covers/the_pragmatic_programmer.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "the_theory_of_error_correcting_codes",
+      "title": "The Theory of Error-Correcting Codes",
+      "subtitle": "MacWilliams & Sloane",
+      "cover": "covers/the_theory_of_error_correcting_codes.jpg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "theorem_proving_in_lean_4",
+      "title": "Theorem Proving in Lean 4",
+      "subtitle": "Avigad, de Moura, Kong & Ullrich",
+      "cover": "covers/theorem_proving_in_lean_4.svg",
+      "review": "slop",
+      "pages": false
+    },
+    {
+      "slug": "type_theory_and_formal_proof",
+      "title": "Type Theory and Formal Proof",
+      "subtitle": "Nederpelt & Geuvers",
+      "cover": "covers/type_theory_and_formal_proof.jpg",
+      "review": "slop",
+      "pages": false
     },
     {
       "slug": "types_and_programming_languages",

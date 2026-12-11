@@ -6,9 +6,10 @@ Published at **https://reverse-distill-computer-textbooks.github.io/** from the 
 
 ## Badges
 
-Each catalog entry can carry two optional fields, shown as badges on its card and explained in the page's legend:
+Each catalog entry can carry these optional fields. `review` and `libgen` show as badges on its card and are explained in the page's legend:
 
 - `review`: the companion's review status, one of `human-reviewed`, `human-review-in-progress`, `ai-review` or `slop`. Leave it out when the status is not known yet.
+- `pages`: `false` when the companion has no GitHub Pages reader yet. The card then links to the repository on GitHub instead of the reader. Remove the field once Pages is turned on for that repository.
 - `libgen`: `true` when the companion's reader can open the reader's own copy of the textbook beside the notes. The repositories never ship the PDF.
 
 The icons are standalone SVGs in `badges/`, so companion READMEs can reuse them.

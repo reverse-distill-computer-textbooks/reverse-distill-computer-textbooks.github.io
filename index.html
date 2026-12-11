@@ -80,7 +80,7 @@
     <ul class="grid" id="catalog" hidden></ul>
     <p class="status" id="status" aria-live="polite">Loading companions…</p>
     <footer>
-      Cover thumbnails come from the local textbook archive when available, or from Open Library (CC BY-SA identifiers). Copyright remains with the respective publishers. The open-web <em>Algorithms for Modern Hardware</em> edition uses an original title card because no print cover exists.
+      Cover thumbnails come from the local textbook archive when available, or from Open Library (CC BY-SA identifiers) and the Internet Archive. Copyright remains with the respective publishers. Books with no print cover (open-web editions) or no cover image we could verify for the right edition use an original title card instead.
     </footer>
   </div>
   <script>
@@ -157,6 +157,7 @@
         legendRow(list, LIBGEN);
       })();
 
+      var ORG = 'https://github.com/reverse-distill-computer-textbooks';
       var catalog = document.getElementById('catalog');
       var status = document.getElementById('status');
       fetch('data/catalog.json', { credentials: 'same-origin' })
@@ -169,7 +170,9 @@
           data.companions.forEach(function (item) {
             var li = document.createElement('li');
             li.className = 'card';
-            var href = base + '/' + item.slug + '/';
+            // "pages": false means the companion has no GitHub Pages reader yet, so link to its repository.
+            var hasPages = item.pages !== false;
+            var href = hasPages ? base + '/' + item.slug + '/' : ORG + '/' + item.slug;
             var a = document.createElement('a');
             a.href = href;
             var img = document.createElement('img');
@@ -184,7 +187,7 @@
             sub.textContent = item.subtitle;
             var site = document.createElement('span');
             site.className = 'site';
-            site.textContent = 'Open reader';
+            site.textContent = hasPages ? 'Open reader' : 'View on GitHub';
             body.appendChild(h2);
             body.appendChild(sub);
             var badges = document.createElement('ul');
