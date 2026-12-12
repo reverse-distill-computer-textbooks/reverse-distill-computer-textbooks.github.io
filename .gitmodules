@@ -1,0 +1,48 @@
+[submodule "repos/algorithms-for-memory-hierarchies"]
+	path = repos/algorithms-for-memory-hierarchies
+	url = https://github.com/reverse-distill-computer-textbooks/algorithms-for-memory-hierarchies.git
+[submodule "repos/algorithms-for-modern-hardware"]
+	path = repos/algorithms-for-modern-hardware
+	url = https://github.com/reverse-distill-computer-textbooks/algorithms-for-modern-hardware.git
+[submodule "repos/compilers_principles_techniques_and_tools"]
+	path = repos/compilers_principles_techniques_and_tools
+	url = https://github.com/reverse-distill-computer-textbooks/compilers_principles_techniques_and_tools.git
+[submodule "repos/computer_architecture_a_quantitative_approach"]
+	path = repos/computer_architecture_a_quantitative_approach
+	url = https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach.git
+[submodule "repos/computer_structures_principles_and_examples"]
+	path = repos/computer_structures_principles_and_examples
+	url = https://github.com/reverse-distill-computer-textbooks/computer_structures_principles_and_examples.git
+[submodule "repos/computer_systems_a_programmer_perspective"]
+	path = repos/computer_systems_a_programmer_perspective
+	url = https://github.com/reverse-distill-computer-textbooks/computer_systems_a_programmer_perspective.git
+[submodule "repos/digital_design"]
+	path = repos/digital_design
+	url = https://github.com/reverse-distill-computer-textbooks/digital_design.git
+[submodule "repos/hackers-delight"]
+	path = repos/hackers-delight
+	url = https://github.com/reverse-distill-computer-textbooks/hackers-delight.git
+[submodule "repos/introduction_to_algorithms"]
+	path = repos/introduction_to_algorithms
+	url = https://github.com/reverse-distill-computer-textbooks/introduction_to_algorithms.git
+[submodule "repos/introduction_to_the_theory_of_computation"]
+	path = repos/introduction_to_the_theory_of_computation
+	url = https://github.com/reverse-distill-computer-textbooks/introduction_to_the_theory_of_computation.git
+[submodule "repos/programming-massively-parallel-processors"]
+	path = repos/programming-massively-parallel-processors
+	url = https://github.com/reverse-distill-computer-textbooks/programming-massively-parallel-processors.git
+[submodule "repos/rust_programming_language"]
+	path = repos/rust_programming_language
+	url = https://github.com/reverse-distill-computer-textbooks/rust_programming_language.git
+[submodule "repos/sequential-and-parallel-algorithms-and-data-structures"]
+	path = repos/sequential-and-parallel-algorithms-and-data-structures
+	url = https://github.com/reverse-distill-computer-textbooks/sequential-and-parallel-algorithms-and-data-structures.git
+[submodule "repos/structure_and_interpretation_of_computer_programs"]
+	path = repos/structure_and_interpretation_of_computer_programs
+	url = https://github.com/reverse-distill-computer-textbooks/structure_and_interpretation_of_computer_programs.git
+[submodule "repos/the-art-of-computer-programming"]
+	path = repos/the-art-of-computer-programming
+	url = https://github.com/reverse-distill-computer-textbooks/the-art-of-computer-programming.git
+[submodule "repos/types_and_programming_languages"]
+	path = repos/types_and_programming_languages
+	url = https://github.com/reverse-distill-computer-textbooks/types_and_programming_languages.git
