@@ -13,11 +13,29 @@
       --card-bg: color-mix(in srgb, Canvas 92%, CanvasText 8%);
       --border: color-mix(in srgb, CanvasText 18%, transparent);
     }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
     body { margin: 0; padding: 1.5rem clamp(1rem, 3vw, 2rem) 3rem; }
     .wrap { max-width: 72rem; margin: 0 auto; }
+    .top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem 1.5rem; }
+    .top h1 { flex: 1 1 18rem; }
+    .top-actions { display: flex; align-items: center; gap: 0.5rem; }
     h1 { font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.2; margin: 0 0 0.5rem; }
     .lede { max-width: 44rem; margin: 0 0 1.25rem; }
-  .org-link { margin-bottom: 2rem; }
+    button, select, input[type="search"], .legend summary {
+      font: inherit; font-size: 0.85rem; color: inherit; background: Canvas;
+      border: 1px solid var(--border); border-radius: 0.4rem; padding: 0.3rem 0.65rem;
+    }
+    button, .legend summary { cursor: pointer; }
+    button:focus-visible, select:focus-visible, input:focus-visible, .legend summary:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+    button[aria-pressed="true"] { background: color-mix(in srgb, Highlight 22%, Canvas); border-color: Highlight; }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 0.75rem 1rem; margin: 0 0 1.25rem; }
+    .toolbar label { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; }
+    .toolbar label > * { text-transform: none; letter-spacing: 0; font-weight: 400; }
+    .toolbar .search { flex: 1 1 14rem; }
+    .toolbar .search input { width: 100%; box-sizing: border-box; }
+    .group { display: flex; gap: 0.25rem; }
+    .count { font-size: 0.85rem; opacity: 0.8; margin: 0 0 0.75rem; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
@@ -35,19 +53,19 @@
     }
     .card a { color: inherit; text-decoration: none; display: flex; flex-direction: column; height: 100%; }
     .card a:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
-    .card img {
+    .card img.cover {
       width: 100%;
       aspect-ratio: 5 / 7;
       object-fit: cover;
       background: #e8e8ec;
       display: block;
     }
-    .card-body { padding: 0.75rem 0.85rem 1rem; flex: 1; }
+    .card-body { padding: 0.75rem 0.85rem 0.85rem; flex: 1; display: flex; flex-direction: column; gap: 0.65rem; }
     .card h2 { font-size: 0.95rem; margin: 0 0 0.35rem; font-weight: 650; line-height: 1.25; }
     .card p { margin: 0; font-size: 0.8rem; opacity: 0.85; }
-    .card .site { margin-top: 0.65rem; font-size: 0.78rem; color: LinkText; text-decoration: underline; }
-    footer { margin-top: 2.5rem; font-size: 0.88rem; opacity: 0.85; max-width: 44rem; }
-    .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.55rem 0 0; padding: 0; list-style: none; }
+    .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: auto; }
+    .card .site { font-size: 0.78rem; color: LinkText; text-decoration: underline; white-space: nowrap; text-align: left; }
+    .badges { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.3rem; margin: 0 0 0 auto; padding: 0; list-style: none; }
     .badge {
       display: inline-flex; align-items: center; gap: 0.3rem;
       padding: 0.12rem 0.45rem 0.12rem 0.2rem;
@@ -55,37 +73,122 @@
       background: Canvas; font-size: 0.7rem; font-weight: 600; line-height: 1.2;
     }
     .badge img, .legend img { width: 1.15rem; height: 1.15rem; aspect-ratio: auto; object-fit: contain; background: none; flex: none; }
-    .legend { margin: 0 0 1.75rem; max-width: 44rem; font-size: 0.85rem; }
-    .legend summary { cursor: pointer; font-weight: 600; }
-    .legend dl { display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 0.6rem; margin: 0.75rem 0 0; }
+    /* Thumbnail mode: badges are icon-only so they fit beside "Open reader". Labels stay for screen readers and tooltips. */
+    .grid:not(.list) .badge { padding: 0.12rem; }
+    .grid:not(.list) .badge span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    /* List mode */
+    .grid.list { grid-template-columns: 1fr; gap: 0.6rem; }
+    .grid.list .card a { flex-direction: row; align-items: stretch; }
+    .grid.list .card img.cover { width: 3.5rem; flex: none; height: auto; aspect-ratio: 5 / 7; }
+    .grid.list .card-body { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; padding: 0.6rem 0.85rem; }
+    .grid.list .card-meta { flex: 1 1 16rem; }
+    .grid.list .card h2 { margin-bottom: 0.15rem; }
+    .grid.list .card-foot { margin-top: 0; flex: 0 1 auto; gap: 1rem; flex-wrap: wrap; }
+    .legend { position: relative; font-size: 0.85rem; }
+    .legend summary { list-style: none; font-weight: 600; white-space: nowrap; }
+    .legend summary::-webkit-details-marker { display: none; }
+    .legend[open] summary { border-color: Highlight; }
+    .legend dl {
+      position: absolute; right: 0; top: calc(100% + 0.4rem); z-index: 10;
+      width: min(26rem, 88vw); box-sizing: border-box;
+      background: Canvas; border: 1px solid var(--border); border-radius: 0.5rem;
+      box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.25);
+      display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 0.6rem; margin: 0; padding: 0.85rem 1rem;
+    }
     .legend dt { display: flex; align-items: center; gap: 0.4rem; font-weight: 600; white-space: nowrap; }
     .legend dd { margin: 0; opacity: 0.85; }
     .legend h3 { grid-column: 1 / -1; font-size: 0.8rem; margin: 0.4rem 0 0; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; }
+    .legend h3:first-child { margin-top: 0; }
     .status { margin-top: 1rem; font-size: 0.9rem; }
     .status.error { color: #b00020; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>Reverse distill — computer textbooks</h1>
+    <div class="top">
+      <h1>Reverse distill — computer textbooks</h1>
+      <div class="top-actions">
+        <details class="legend" id="legend">
+          <summary>What the badges mean</summary>
+          <dl id="legend-list"></dl>
+        </details>
+        <button type="button" id="theme-toggle" aria-label="Switch to dark mode">Dark mode</button>
+      </div>
+    </div>
     <p class="lede">
       Independent study companions: notes, runnable examples, and static readers aligned to well-known textbooks.
       These projects are <strong>not</strong> replacements for the books. Study with your own licensed editions.
+      <a href="https://github.com/orgs/reverse-distill-computer-textbooks">Organization on GitHub</a>.
     </p>
-    <p class="org-link"><a href="https://github.com/orgs/reverse-distill-computer-textbooks">Organization on GitHub</a></p>
-    <details class="legend" id="legend">
-      <summary>What the badges mean</summary>
-      <dl id="legend-list"></dl>
-    </details>
+    <form class="toolbar" id="toolbar" role="search" onsubmit="return false">
+      <label class="search">Search
+        <input type="search" id="q" placeholder="Title, author or year" autocomplete="off">
+      </label>
+      <label>Review status
+        <select id="f-review"></select>
+      </label>
+      <label>Reader features
+        <select id="f-feature">
+          <option value="">All</option>
+          <option value="libgen">Bring your own PDF</option>
+          <option value="pages">Web reader available</option>
+          <option value="repo">Repository only (no web reader yet)</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="status">Status (default)</option>
+          <option value="name">Name</option>
+          <option value="author">Author</option>
+          <option value="year">Year</option>
+          <option value="features">Reader features</option>
+        </select>
+      </label>
+      <button type="button" id="reverse" aria-pressed="false">Reverse order</button>
+      <div class="group" role="group" aria-label="View">
+        <button type="button" id="view-grid" aria-pressed="true">Thumbnails</button>
+        <button type="button" id="view-list" aria-pressed="false">List</button>
+      </div>
+    </form>
+    <p class="count" id="count" aria-live="polite"></p>
     <ul class="grid" id="catalog" hidden></ul>
     <p class="status" id="status" aria-live="polite">Loading companions…</p>
-    <footer>
-      Cover thumbnails come from the local textbook archive when available, or from Open Library (CC BY-SA identifiers) and the Internet Archive. Copyright remains with the respective publishers. Books with no print cover (open-web editions) or no cover image we could verify for the right edition use an original title card instead.
-    </footer>
   </div>
   <script>
     (function () {
-      // One table drives both the legend and the per-card badges.
+      function store(key, value) {
+        try {
+          if (value === undefined) return localStorage.getItem(key);
+          localStorage.setItem(key, value);
+        } catch (e) { /* storage unavailable: preferences just don't persist */ }
+        return null;
+      }
+
+      // Light/dark mode: follow the system until the visitor picks one.
+      var root = document.documentElement;
+      var themeButton = document.getElementById('theme-toggle');
+      var systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+      function currentTheme() {
+        return root.getAttribute('data-theme') || (systemDark.matches ? 'dark' : 'light');
+      }
+      function syncThemeButton() {
+        var next = currentTheme() === 'dark' ? 'light' : 'dark';
+        themeButton.textContent = next === 'light' ? 'Light mode' : 'Dark mode';
+        themeButton.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+      }
+      var savedTheme = store('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') root.setAttribute('data-theme', savedTheme);
+      themeButton.addEventListener('click', function () {
+        var next = currentTheme() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        store('theme', next);
+        syncThemeButton();
+      });
+      if (systemDark.addEventListener) systemDark.addEventListener('change', syncThemeButton);
+      syncThemeButton();
+
+      // One table drives the legend, the filter, the sort order and the per-card badges.
+      // Object order is the default sort order (best reviewed first).
       // catalog.json: "review" is one of the REVIEW keys; "libgen": true marks the PDF badge.
       var REVIEW = {
         'human-reviewed': {
@@ -109,6 +212,7 @@
           help: 'Not reviewed yet, by a person or by AI. Expect errors.'
         }
       };
+      var REVIEW_KEYS = Object.keys(REVIEW);
       var LIBGEN = {
         label: 'Bring your own PDF',
         icon: 'badges/libgen.svg',
@@ -145,65 +249,201 @@
         list.appendChild(dd);
       }
 
+      var legend = document.getElementById('legend');
       (function buildLegend() {
         var list = document.getElementById('legend-list');
         var h = document.createElement('h3');
         h.textContent = 'Review status';
         list.appendChild(h);
-        Object.keys(REVIEW).forEach(function (k) { legendRow(list, REVIEW[k]); });
+        REVIEW_KEYS.forEach(function (k) { legendRow(list, REVIEW[k]); });
         h = document.createElement('h3');
         h.textContent = 'Reader features';
         list.appendChild(h);
         legendRow(list, LIBGEN);
       })();
+      // The legend is a popover: close it on Escape or a click elsewhere.
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && legend.open) { legend.open = false; legend.querySelector('summary').focus(); }
+      });
+      document.addEventListener('click', function (e) {
+        if (legend.open && !legend.contains(e.target)) legend.open = false;
+      });
+
+      // Filter by review status.
+      var fReview = document.getElementById('f-review');
+      [['', 'All']].concat(REVIEW_KEYS.map(function (k) { return [k, REVIEW[k].label]; }))
+        .concat([['unknown', 'Not set']]).forEach(function (o) {
+          var opt = document.createElement('option');
+          opt.value = o[0];
+          opt.textContent = o[1];
+          fReview.appendChild(opt);
+        });
+
+      // The catalog has a free-text subtitle such as "Author (1976)" or "Author · first edition (1992)".
+      // Split it into an author and a year here so the page needs no extra data fields.
+      function parseSubtitle(subtitle) {
+        var s = subtitle || '';
+        var y = s.match(/\b(1[5-9]\d\d|20\d\d)\b/);
+        var author = s.split(/\s+[·(]/)[0].trim();
+        return { author: author, year: y ? parseInt(y[1], 10) : null };
+      }
+      function reviewRank(item) {
+        var i = REVIEW_KEYS.indexOf(item.review);
+        return i < 0 ? REVIEW_KEYS.length : i;
+      }
+      function featureRank(item) {
+        return (item.libgen ? 2 : 0) + (item.pages !== false ? 1 : 0);
+      }
+      function cmpText(a, b) { return a.localeCompare(b, undefined, { sensitivity: 'base', numeric: true }); }
+
+      var SORTS = {
+        status: function (a, b) { return reviewRank(a) - reviewRank(b); },
+        name: function (a, b) { return cmpText(a.title, b.title); },
+        author: function (a, b) { return cmpText(a.author, b.author); },
+        year: function (a, b) {
+          if (a.year === b.year) return 0;
+          if (a.year === null) return 1;
+          if (b.year === null) return -1;
+          return a.year - b.year;
+        },
+        features: function (a, b) { return featureRank(b) - featureRank(a); }
+      };
 
       var ORG = 'https://github.com/reverse-distill-computer-textbooks';
       var catalog = document.getElementById('catalog');
       var status = document.getElementById('status');
+      var count = document.getElementById('count');
+      var q = document.getElementById('q');
+      var fFeature = document.getElementById('f-feature');
+      var sortSel = document.getElementById('sort');
+      var reverse = document.getElementById('reverse');
+      var viewGrid = document.getElementById('view-grid');
+      var viewList = document.getElementById('view-list');
+      var items = [];
+      var base = '';
+
+      // Served from a local checkout (not from the published site), a companion's reader opens from repos/<slug>/ when
+      // that local copy exists; otherwise the link stays on the github.io reader. repos/ is a link to the local
+      // reverse-distill-computer-textbooks-repos folder and is not published.
+      var localReaders = {};
+      function isPublishedHost() {
+        try { return new URL(base).host === location.host; } catch (e) { return true; }
+      }
+      function hasLocalReader(slug) {
+        if (isPublishedHost()) return Promise.resolve(false);
+        if (!localReaders[slug]) {
+          localReaders[slug] = fetch('repos/' + slug + '/index.html', { method: 'HEAD' })
+            .then(function (r) { return r.ok; }, function () { return false; });
+        }
+        return localReaders[slug];
+      }
+
+      function card(item) {
+        var li = document.createElement('li');
+        li.className = 'card';
+        // "pages": false means the companion has no GitHub Pages reader yet, so link to its repository.
+        var hasPages = item.pages !== false;
+        var a = document.createElement('a');
+        a.href = hasPages ? base + '/' + item.slug + '/' : ORG + '/' + item.slug;
+        if (hasPages) hasLocalReader(item.slug).then(function (local) {
+          if (local) a.href = 'repos/' + item.slug + '/';
+        });
+        var img = document.createElement('img');
+        img.className = 'cover';
+        img.src = item.cover;
+        img.alt = item.title + ' cover';
+        img.loading = 'lazy';
+        var body = document.createElement('div');
+        body.className = 'card-body';
+        var meta = document.createElement('div');
+        meta.className = 'card-meta';
+        var h2 = document.createElement('h2');
+        h2.textContent = item.title;
+        var sub = document.createElement('p');
+        sub.textContent = item.subtitle;
+        meta.appendChild(h2);
+        meta.appendChild(sub);
+        // "Open reader" on the left, badges on the right, on one row.
+        var foot = document.createElement('div');
+        foot.className = 'card-foot';
+        var site = document.createElement('span');
+        site.className = 'site';
+        site.textContent = hasPages ? 'Open reader' : 'View on GitHub';
+        foot.appendChild(site);
+        var badges = document.createElement('ul');
+        badges.className = 'badges';
+        badges.setAttribute('aria-label', 'Status');
+        if (REVIEW[item.review]) badges.appendChild(badge(REVIEW[item.review]));
+        if (item.libgen) badges.appendChild(badge(LIBGEN));
+        if (badges.childNodes.length) foot.appendChild(badges);
+        body.appendChild(meta);
+        body.appendChild(foot);
+        a.appendChild(img);
+        a.appendChild(body);
+        li.appendChild(a);
+        return li;
+      }
+
+      function matches(item) {
+        var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+        var hay = (item.title + ' ' + item.subtitle + ' ' + item.slug).toLowerCase();
+        for (var i = 0; i < terms.length; i++) if (hay.indexOf(terms[i]) < 0) return false;
+        if (fReview.value === 'unknown') { if (REVIEW[item.review]) return false; }
+        else if (fReview.value && item.review !== fReview.value) return false;
+        var f = fFeature.value;
+        if (f === 'libgen' && !item.libgen) return false;
+        if (f === 'pages' && item.pages === false) return false;
+        if (f === 'repo' && item.pages !== false) return false;
+        return true;
+      }
+
+      function render() {
+        var cmp = SORTS[sortSel.value];
+        var sign = reverse.getAttribute('aria-pressed') === 'true' ? -1 : 1;
+        // Ties always fall back to the title so the order is stable and predictable.
+        var shown = items.filter(matches).sort(function (a, b) {
+          return sign * cmp(a, b) || cmpText(a.title, b.title);
+        });
+        catalog.textContent = '';
+        shown.forEach(function (item) { catalog.appendChild(card(item)); });
+        count.textContent = shown.length === items.length
+          ? items.length + ' companions'
+          : shown.length + ' of ' + items.length + ' companions';
+        status.textContent = shown.length ? '' : 'No companions match your search and filters.';
+      }
+
+      function setView(list) {
+        catalog.classList.toggle('list', list);
+        viewList.setAttribute('aria-pressed', String(list));
+        viewGrid.setAttribute('aria-pressed', String(!list));
+        store('view', list ? 'list' : 'grid');
+      }
+      viewGrid.addEventListener('click', function () { setView(false); });
+      viewList.addEventListener('click', function () { setView(true); });
+      reverse.addEventListener('click', function () {
+        reverse.setAttribute('aria-pressed', String(reverse.getAttribute('aria-pressed') !== 'true'));
+        render();
+      });
+      [q, fReview, fFeature, sortSel].forEach(function (el) {
+        el.addEventListener('input', render);
+      });
+      setView(store('view') === 'list');
+
       fetch('data/catalog.json', { credentials: 'same-origin' })
         .then(function (r) {
           if (!r.ok) throw new Error('catalog load failed');
           return r.json();
         })
         .then(function (data) {
-          var base = data.base.replace(/\/$/, '');
-          data.companions.forEach(function (item) {
-            var li = document.createElement('li');
-            li.className = 'card';
-            // "pages": false means the companion has no GitHub Pages reader yet, so link to its repository.
-            var hasPages = item.pages !== false;
-            var href = hasPages ? base + '/' + item.slug + '/' : ORG + '/' + item.slug;
-            var a = document.createElement('a');
-            a.href = href;
-            var img = document.createElement('img');
-            img.src = item.cover;
-            img.alt = item.title + ' cover';
-            img.loading = 'lazy';
-            var body = document.createElement('div');
-            body.className = 'card-body';
-            var h2 = document.createElement('h2');
-            h2.textContent = item.title;
-            var sub = document.createElement('p');
-            sub.textContent = item.subtitle;
-            var site = document.createElement('span');
-            site.className = 'site';
-            site.textContent = hasPages ? 'Open reader' : 'View on GitHub';
-            body.appendChild(h2);
-            body.appendChild(sub);
-            var badges = document.createElement('ul');
-            badges.className = 'badges';
-            badges.setAttribute('aria-label', 'Status');
-            if (REVIEW[item.review]) badges.appendChild(badge(REVIEW[item.review]));
-            if (item.libgen) badges.appendChild(badge(LIBGEN));
-            if (badges.childNodes.length) body.appendChild(badges);
-            body.appendChild(site);
-            a.appendChild(img);
-            a.appendChild(body);
-            li.appendChild(a);
-            catalog.appendChild(li);
+          base = data.base.replace(/\/$/, '');
+          items = data.companions.map(function (c) {
+            var p = parseSubtitle(c.subtitle);
+            c.author = p.author;
+            c.year = p.year;
+            return c;
           });
           catalog.hidden = false;
-          status.textContent = '';
+          render();
         })
         .catch(function () {
           status.textContent = 'Could not load the companion catalog.';
