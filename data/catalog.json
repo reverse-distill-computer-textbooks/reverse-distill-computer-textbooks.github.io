@@ -951,10 +951,11 @@
     {
       "slug": "modern_operating_systems",
       "title": "Modern Operating Systems",
-      "subtitle": "Tanenbaum & Bos · fifth edition (2022)",
+      "subtitle": "Tanenbaum & Bos",
       "cover": "covers/modern_operating_systems.svg",
-      "review": "slop",
-      "pages": false
+      "review": "human-reviewed",
+      "pages": false,
+      "libgen": true
     },
     {
       "slug": "natural_language_processing_for_prolog_programmers",
@@ -1008,7 +1009,9 @@
       "title": "Operating System Concepts",
       "subtitle": "Silberschatz, Galvin & Gagne",
       "cover": "covers/operating_system_concepts.svg",
-      "pages": false
+      "pages": false,
+      "review": "human-reviewed",
+      "libgen": true
     },
     {
       "slug": "operating_systems_three_easy_pieces",
