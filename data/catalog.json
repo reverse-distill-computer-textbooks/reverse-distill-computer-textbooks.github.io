@@ -238,7 +238,8 @@
       "title": "Computer Architecture: A Quantitative Approach",
       "subtitle": "Hennessy & Patterson",
       "cover": "covers/computer_architecture_a_quantitative_approach.jpg",
-      "review": "human-review-in-progress"
+      "review": "human-review-in-progress",
+      "libgen": true
     },
     {
       "slug": "computer_arithmetic",

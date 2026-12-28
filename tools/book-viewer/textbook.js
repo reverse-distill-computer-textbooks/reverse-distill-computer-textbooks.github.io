@@ -29,6 +29,8 @@ window.textbook = (() => {
         url: bookURL(edition).href,
         disableAutoFetch: true,
         disableStream: true,
+        // Some books make PDF.js read most of the file; 64 KB pieces take thousands of requests.
+        rangeChunkSize: 1 << 20,
         standardFontDataUrl: new URL("standard_fonts/", vendor).href,
         wasmUrl: new URL("wasm/", vendor).href
       }).promise;
