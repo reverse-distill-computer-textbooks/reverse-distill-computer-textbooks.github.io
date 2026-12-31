@@ -953,7 +953,7 @@
       "title": "Modern Operating Systems",
       "subtitle": "Tanenbaum & Bos",
       "cover": "covers/modern_operating_systems.jpg",
-      "review": "human-reviewed",
+      "review": "human-review-in-progress",
       "libgen": true,
       "pages": false
     },
@@ -1010,7 +1010,7 @@
       "subtitle": "Silberschatz, Galvin & Gagne",
       "cover": "covers/operating_system_concepts.jpg",
       "pages": false,
-      "review": "human-reviewed",
+      "review": "human-review-in-progress",
       "libgen": true
     },
     {
