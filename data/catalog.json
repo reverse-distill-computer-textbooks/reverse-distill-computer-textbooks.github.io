@@ -794,7 +794,8 @@
       "title": "Introduction to the Theory of Computation",
       "subtitle": "Michael Sipser",
       "cover": "covers/introduction_to_the_theory_of_computation.png",
-      "review": "slop"
+      "review": "slop",
+      "libgen": true
     },
     {
       "slug": "introduction_to_the_theory_of_error_correcting_codes",
