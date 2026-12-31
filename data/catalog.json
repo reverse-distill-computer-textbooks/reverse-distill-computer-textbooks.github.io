@@ -1385,7 +1385,8 @@
       "title": "The 8086/8088 Primer",
       "subtitle": "Stephen P. Morse · second edition (1982)",
       "cover": "covers/the_8086_8088_primer.jpg",
-      "review": "slop",
+      "review": "human-reviewed",
+      "libgen": true,
       "pages": false
     },
     {
